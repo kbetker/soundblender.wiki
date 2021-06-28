@@ -38,6 +38,6 @@ SoundBlender is a customizable soundboard where users can create audio environme
 
 # 7. Bonus - Users Page
 
-* Logged in users can view other users' page
+* Logged in users can view other users' publicly made Sounds
 
 
