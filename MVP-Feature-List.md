@@ -17,8 +17,27 @@ SoundBlender is a customizable soundboard where users can create audio environme
 * Logged in users can edit attributes to their audio file.
 * Logged in users can remove audio files from their list.
 
-# 3. Sounds
+# 3. Categories
 
-* Logged in users can upload audio files.
-* Logged in users can edit attributes to their audio file.
-* Logged in users can remove audio files from their list.
+* Logged in users can create/edit/remove Categories that house Sounds.
+* Logged in users can add/remove Sounds.
+
+# 4. Scenes
+
+* Logged in users can create/remove Scenes that house Categories.
+* Logged in users can add/remove Categories to Scenes.
+
+# 5. QuickScenes
+
+* Logged in users can create/remove/edit QuickScenes.
+
+# 6. Bonus - Public Library
+
+* All users can browse all sounds that have been made public.
+* Logged in users can make their sounds public and add public sounds to personal library
+
+# 7. Bonus - Users Page
+
+* Logged in users can view other users' page
+
+
