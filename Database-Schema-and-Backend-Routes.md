@@ -1,3 +1,6 @@
+![Schema](http://kevinbetker.com/App_Academy/soundblender/Screen%20Shot%202021-06-29%20at%2011.38.00%20AM.png)
+
+
 ## Users
 `POST /login`
 * Logs in User
