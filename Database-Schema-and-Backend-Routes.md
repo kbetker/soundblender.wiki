@@ -1,4 +1,4 @@
-![Schema](http://kevinbetker.com/App_Academy/soundblender/Screen%20Shot%202021-06-29%20at%2011.38.00%20AM.png)
+![Schema](http://kevinbetker.com/App_Academy/soundblender/soundblender_schema.png)
 
 
 ## Users
