@@ -6,14 +6,21 @@
 * Creates and logs in new User
 
 ## Collections
-`POST /users/:user_id/collection`
+`POST /user/:user_id/collection`
 * Creates a new collection
 
-`GET /users/:user_id/collection/:collection_id`
+`GET /user/:user_id/collection/:collection_id`
 * Returns a list of Collections
 
-`PUT /users/:user_id/collection/:collection_id`
+`PUT /user/:user_id/collection/:collection_id`
 * Updates a Collection
 
-`DELETE /users/:user_id/collection/:collection_id`
+`DELETE /user/:user_id/collection/:collection_id`
 * Deletes a Collection
+
+## Scenes
+`POST /user/:user_id/collection/:collection_id`
+* Creates a new collection
+
+`GET /user/:user_id/collection/:collection_id/`
+* Creates a new collection
