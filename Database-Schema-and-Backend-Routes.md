@@ -12,7 +12,7 @@
 `POST /user/:user_id/collection`
 * Creates a new collection
 
-`GET /user/:user_id/collection/:collection_id`
+`GET /collection/:id`
 * Returns a list of Collections
 
 `PUT /user/:user_id/collection/:collection_id`
@@ -22,8 +22,10 @@
 * Deletes a Collection
 
 ## Scenes
-`POST /user/:user_id/collection/:collection_id`
+`GET /scene/:id`
 * Creates a new collection
 
-`GET /user/:user_id/collection/:collection_id/`
+`POST /user/:user_id/collection/:collection_id/scene`
 * Creates a new collection
+
+
