@@ -8,24 +8,68 @@
 `POST /signup`
 * Creates and logs in new User
 
-## Collections
-`POST /user/:user_id/collection`
-* Creates a new collection
 
-`GET /collection/:id`
-* Returns a list of Collections
 
-`PUT /user/:user_id/collection/:collection_id`
-* Updates a Collection
+## Sounds
+`POST /sound`
+* Creates a new Sound
 
-`DELETE /user/:user_id/collection/:collection_id`
-* Deletes a Collection
+`GET /sounds`
+* Returns a list of sounds
+
+`PUT /sound/:id`
+* Edits attributes on Sound
+
+`DELETE /sound/:id`
+* Removes sound from User's Library
+
+
+
+## Categories
+`POST /category`
+* Creates a new Category
+
+`GET /categories`
+* Returns a list of Categories
+
+`PUT /category/:id`
+* Edits a Category
+
+`Delete /category/:id`
+* Deletes a Category
+
+
 
 ## Scenes
-`GET /scene/:id`
+`POST /scene`
+* Creates a new Scene
+
+`GET /scenes`
+* Returns Scene list
+
+`PUT /scene/:id`
+* Edits a scene
+
+`Delete /scene/:id`
+* Deletes a scene
+
+
+
+
+## Collections
+`POST /collection`
 * Creates a new collection
 
-`POST /user/:user_id/collection/:collection_id/scene`
-* Creates a new collection
+`GET /collections`
+* Returns a list of Collections
+
+`GET /collection/:id`
+* Returns a Collection
+
+`PUT /collection/:collection_id`
+* Updates a Collection
+
+`DELETE /collection/:collection_id`
+* Deletes a Collection
 
 
