@@ -1,4 +1,4 @@
-![Schema](http://kevinbetker.com/App_Academy/soundblender/soundblender_schema.png)
+![Schema](http://kevinbetker.com/App_Academy/soundblender/githubStuffs/schema.jpg)
 
 
 ## Users
