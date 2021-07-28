@@ -36,7 +36,7 @@ SoundBlender is a customizable soundboard where users can create audio environme
 
 * Logged in users can create/remove/edit QuickScenes.
 
-# 6. MIDI Incorporation
+# 6. MIDI Incorporation - stretch goal
 
 * Logged in users can use external MIDI devices to control the Sounds
 
